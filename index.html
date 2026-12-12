@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Andika Ibnu Rusdy - Web Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <a href="#home" class="brand">Andika Ibnu Rusdy</a>
+        <button
+          class="burger"
+          id="burger"
+          aria-label="Buka menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#about">Tentang Saya</a></li>
+          <li><a href="#skills">Kemampuan</a></li>
+          <li><a href="#portfolio">Proyek</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <!-- Home -->
+      <section class="hero" id="home">
+        <div class="wrap">
+          <div>
+            <h1>Andika<br />Ibnu Rusdy</h1>
+            <p class="role">
+              Saya seorang <span class="typed" id="typed">Web Developer</span
+              ><br />Membuat website yang rapi, cepat, dan mudah digunakan.
+            </p>
+            <div class="cta">
+              <a href="#portfolio" class="btn solid">Lihat proyek</a>
+              <a href="#contact" class="btn ghost">Hubungi saya</a>
+            </div>
+          </div>
+          <div class="photo">
+            <img
+              src="foto.jpg"
+              alt="Foto profil Andika Ibnu Rusdy"
+              width="400"
+              height="500"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="about" id="about">
+        <div class="wrap grid">
+          <div class="photo">
+            <img
+              src="foto.jpg"
+              alt="Foto Andika Ibnu Rusdy"
+              width="400"
+              height="500"
+              loading="lazy"
+            />
+          </div>
+          <div>
+            <h2 class="sec-title">Tentang Saya</h2>
+            <p>
+              Halo, saya Andika Ibnu Rusdy, mahasiswa semester 5 Teknik
+              Informatika yang tinggal di Tangerang. Saya mulai belajar
+              pemrograman web sejak SMK dan sejak itu terus membangun berbagai
+              proyek, dari tugas kuliah hingga website untuk usaha kecil.
+            </p>
+            <p>
+              Saya suka tampilan yang sederhana dan fungsional. Bagi saya,
+              website yang baik adalah website yang bisa dipahami pengunjung
+              dalam hitungan detik dan tetap nyaman dibuka di ponsel.
+            </p>
+            <dl class="info">
+              <div>
+                <dt>Nama lengkap</dt>
+                <dd>Andika Ibnu Rusdy</dd>
+              </div>
+              <div>
+                <dt>Domisili</dt>
+                <dd>Tangerang, Banten</dd>
+              </div>
+              <div>
+                <dt>Pendidikan</dt>
+                <dd>S1 Sistem Informasi</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>Terbuka untuk magang</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="skills" id="skills">
+        <div class="wrap">
+          <h2 class="sec-title">Kemampuan</h2>
+          <p class="sec-lead">
+            Teknologi yang saya gunakan untuk membangun dan merancang website.
+          </p>
+          <div class="skill-grid">
+            <div>
+              <h3>Pemrograman</h3>
+              <div class="skill">
+                <div class="row"><span>HTML</span><span>90%</span></div>
+                <div class="bar"><i data-w="90"></i></div>
+              </div>
+              <div class="skill">
+                <div class="row"><span>CSS</span><span>85%</span></div>
+                <div class="bar"><i data-w="85"></i></div>
+              </div>
+              <div class="skill">
+                <div class="row"><span>JavaScript</span><span>75%</span></div>
+                <div class="bar"><i data-w="75"></i></div>
+              </div>
+              <div class="skill">
+                <div class="row">
+                  <span>PHP dan MySQL</span><span>65%</span>
+                </div>
+                <div class="bar"><i data-w="65"></i></div>
+              </div>
+            </div>
+            <div>
+              <h3>Desain dan alat kerja</h3>
+              <div class="skill">
+                <div class="row">
+                  <span>Desain antarmuka</span><span>80%</span>
+                </div>
+                <div class="bar"><i data-w="80"></i></div>
+              </div>
+              <div class="skill">
+                <div class="row">
+                  <span>Responsive layout</span><span>88%</span>
+                </div>
+                <div class="bar"><i data-w="88"></i></div>
+              </div>
+              <div class="tools" style="margin-top: 2rem">
+                <span>Git</span><span>GitHub</span><span>Figma</span
+                ><span>VS Code</span><span>Bootstrap</span><span>Laravel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio -->
+      <section id="portfolio">
+        <div class="wrap">
+          <h2 class="sec-title">Proyek</h2>
+          <p class="sec-lead">
+            Lima proyek pilihan dari tugas kuliah dan pengerjaan untuk usaha
+            kecil.
+          </p>
+          <article class="card">
+            <div class="thumb">KT</div>
+            <div class="body">
+              <h3>First Website</h3>
+              <p>
+                Ini adalah projek pertama website saya yang dikerjakan pure
+                coding manual tanpa bantuan AI sebelum saya menggunakan AI
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a href="https://andikaibnur-design.github.io/umkm/"
+                >Lihat detail</a
+              >
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">TK</div>
+            <div class="body">
+              <h3>Toko Kriya</h3>
+              <p>
+                Toko online sederhana untuk produk kerajinan tangan. Pengunjung
+                bisa melihat produk, memasukkan ke keranjang, dan mengirim
+                pesanan lewat formulir checkout.
+              </p>
+              <div class="tags">
+                <span>PHP</span><span>MySQL</span><span>Bootstrap</span>
+              </div>
+              <a href="https://andikaibnur-design.github.io/pertemuan20/"
+                >Lihat detail</a
+              >
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">SA</div>
+            <div class="body">
+              <h3>Projek Kuliahan</h3>
+              <p>Aplikasi sederhana</p>
+              <div class="tags"><span>Laravel</span><span>MySQL</span></div>
+              <a href="https://andikaibnur-design.github.io/pertemuan4/"
+                >Lihat detail</a
+              >
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">CK</div>
+            <div class="body">
+              <h3>Catatan Keuangan</h3>
+              <p>
+                Aplikasi web untuk mencatat pemasukan dan pengeluaran harian.
+                Data tersimpan di peramban dan ditampilkan dalam ringkasan per
+                bulan.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a href="https://andikaibnur-design.github.io/pertemuan18/"
+                >Lihat detail</a
+              >
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">UD</div>
+            <div class="body">
+              <h3>Undangan Digital</h3>
+              <p>
+                Halaman undangan acara dengan hitung mundur, peta lokasi, dan
+                formulir konfirmasi kehadiran yang nyaman dibuka dari ponsel.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a href="https://andikaibnur-design.github.io/pertemuan19/"
+                >Lihat detail</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact" id="contact">
+        <div class="wrap grid">
+          <div>
+            <h2 class="sec-title">Kontak</h2>
+            <p class="sec-lead">
+              Ada proyek, pertanyaan, atau tawaran magang? Kirim pesan dan saya
+              akan membalas secepatnya.
+            </p>
+            <ul class="channels">
+              <li>
+                <small>Email</small
+                ><a href="mailto:andika.ibnu@email.com"
+                  >andika.ibnu@email.com</a
+                >
+              </li>
+              <li>
+                <small>Telepon</small
+                ><a href="tel:+6281234567890">+62 812 3456 7890</a>
+              </li>
+              <li><small>Lokasi</small>Tangerang, Banten</li>
+              <li>
+                <small>GitHub</small
+                ><a
+                  href="https://github.com/andikaibnur-design"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/andikaibnur-design</a
+                >
+              </li>
+            </ul>
+          </div>
+          <form id="form" novalidate>
+            <label
+              >Nama<input
+                type="text"
+                id="nama"
+                name="nama"
+                autocomplete="name" /><span class="err" data-for="nama"></span
+            ></label>
+            <label
+              >Email<input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email" /><span class="err" data-for="email"></span
+            ></label>
+            <label
+              >Pesan<textarea id="pesan" name="pesan"></textarea
+              ><span class="err" data-for="pesan"></span
+            ></label>
+            <button type="submit" class="btn solid">Kirim pesan</button>
+            <div id="status" role="status"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>
+          &copy; <span id="year"></span> Andika Ibnu Rusdy. Seluruh hak cipta
+          dilindungi.
+        </p>
+        <ul>
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#portfolio">Proyek</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
